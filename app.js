@@ -5,7 +5,8 @@
 // c) Display the message in alert box.
 
 // Your Code Here
-
+var message = "Hello World";
+alert(message);
 
 
 
@@ -17,8 +18,8 @@
 // string concatenation)
 
 // Your Code Here
-
-
+var email = "asifmeerab408@gmail.com";
+alert("My email address is " + email);
 
 
 // Question No3
@@ -27,7 +28,10 @@
 // “▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬”
 
 // Your Code Here
+var specialString = "▬▬▬▬▬▬▬▬▬ஜ۩۞۩ஜ▬▬▬▬▬▬▬▬▬";
 
+alert(specialString);
+document.write(specialString);
 
 
 
@@ -43,7 +47,11 @@
 // Doe ordered 5 T-shirt(s) on XYZ Clothing store”.
 
 // Your Code Here
+var visitorName = "Muhammad Zaid";
+var productTitle = "T-shirt";
+var quantity = 5;
 
+document.write(visitorName + " ordered " + quantity + " " + productTitle + "(s) on XYZ Clothing store");
 
 
 
@@ -53,6 +61,19 @@
 
 // Your Code Here
 
+// Legal variable names:
+var firstName;
+var userName;
+var age;
+var studentName;
+var $price;
+
+// Illegal variable names:
+// 123name
+// user-name
+// user name
+// @email
+// var
 
 
 
@@ -64,6 +85,12 @@
 
 // Your Code Here
 
+var ticketPrice = 600;
+var numberOfTickets = 5;
+
+var totalCost = ticketPrice * numberOfTickets;
+
+document.write("Total cost of 5 movie tickets is " + totalCost + " PKR");
 
 
 
@@ -73,7 +100,21 @@
 
 // Your Code Here
 
+// Question No7
+// Write a script to display multiplication table of any number in your browser.
 
+var number = 5;
+
+document.write(number + " x 1 = " + number * 1 + "<br>");
+document.write(number + " x 2 = " + number * 2 + "<br>");
+document.write(number + " x 3 = " + number * 3 + "<br>");
+document.write(number + " x 4 = " + number * 4 + "<br>");
+document.write(number + " x 5 = " + number * 5 + "<br>");
+document.write(number + " x 6 = " + number * 6 + "<br>");
+document.write(number + " x 7 = " + number * 7 + "<br>");
+document.write(number + " x 8 = " + number * 8 + "<br>");
+document.write(number + " x 9 = " + number * 9 + "<br>");
+document.write(number + " x 10 = " + number * 10 + "<br>");
 
 // Question No8
 // Assume we have 10 US dollars & 25 Saudi Riyals. Write a
@@ -84,7 +125,14 @@
 
 // Your Code Here
 
+// Question No8
+// Assume we have 10 US dollars & 25 Saudi Riyals. Write a
+// script to convert the total currency to Pakistani Rupees.
+// Perform all calculations in a single expression.
 
+var totalInPKR = (10 * 104.80) + (25 * 28);
+
+document.write("Total Currency in Pakistani Rupees is " + totalInPKR + " PKR");
 
 
 // Question No9
@@ -100,7 +148,13 @@
 
 // Your Code Here
 
+var a = 2, b = 1;
 
+var result = --a - --b + ++b + b--;
+
+document.write("a = " + a + "<br>");
+document.write("b = " + b + "<br>");
+document.write("result = " + result + "<br>");
 
 
 // Question No10
@@ -110,3 +164,20 @@
 // should be displayed by default.
 
 // Your Code Here 
+
+var number = prompt("Enter a number:");
+
+if (number === null || number === "") {
+    number = 5;
+}
+
+document.write(number + " x 1 = " + number * 1 + "<br>");
+document.write(number + " x 2 = " + number * 2 + "<br>");
+document.write(number + " x 3 = " + number * 3 + "<br>");
+document.write(number + " x 4 = " + number * 4 + "<br>");
+document.write(number + " x 5 = " + number * 5 + "<br>");
+document.write(number + " x 6 = " + number * 6 + "<br>");
+document.write(number + " x 7 = " + number * 7 + "<br>");
+document.write(number + " x 8 = " + number * 8 + "<br>");
+document.write(number + " x 9 = " + number * 9 + "<br>");
+document.write(number + " x 10 = " + number * 10 + "<br>");
